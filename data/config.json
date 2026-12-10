@@ -1,0 +1,16 @@
+{
+  "build": "sjuf-6dbae1",
+  "stack": [
+    "bash",
+    "go",
+    "lua",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 528,
+  "rev": "wwmy-ec99"
+}
