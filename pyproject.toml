@@ -1,0 +1,17 @@
+[project]
+name = "new-world-aeternum-menu-2026"
+version = "0.3.0"
+description = "Sample preset printer for New World Aeternum"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+new-world-aeternum-menu-2026 = "new_world_aeternum_menu_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# qb6g-2fb5
